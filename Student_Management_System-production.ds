@@ -69,7 +69,7 @@
 			Present_Flag
 			(
     			type = formula
-				value =  if(STATUS == "Present",1,0)
+				value =  if(STATUS == "PRESENT",1,0)
 				visibility = false
 	 			row = 1
 	 			column = 1   
